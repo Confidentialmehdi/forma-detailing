@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0b0c" />
+  <meta name="description" content="FORMA — Контакты. Детейлинг в Москве." />
+  <title>Контакты — FORMA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Unbounded:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=34" />
+</head>
+<body data-base="." data-page="kontakty">
+  <div id="chrome-top"></div>
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="breadcrumb"><a href="index.html">Главная</a><span>/</span><span>Контакты</span></div>
+      <p class="eyebrow">Студия</p>
+      <h1>Как связаться и добраться</h1>
+      <p class="section-lede"><span data-site="addressShort">Большая Никитская, 22с1</span> · <span data-site="district">Пресненский район</span> · <span data-site="metro">м. Арбатская</span>, ~7 минут пешком</p>
+    </section>
+    <section class="page-section">
+      <div class="feature-strip">
+        <article><h3>Часы работы</h3><p><span data-site="hours">Пн–Сб 10:00–21:00</span><br /><span data-site="hoursExtra">Вс — выходной</span></p></article>
+        <article><h3>На машине</h3><p>Въезд со двора.<br />Позвоните — откроем шлагбаум</p></article>
+        <article><h3>В мессенджерах</h3><p>Telegram и WhatsApp<br />ежедневно <span data-site="hours">10:00–21:00</span></p></article>
+      </div>
+      <div class="contact-grid" style="margin-bottom:16px">
+        <div class="contact-card"><h3>Телефон</h3><p><a data-site-tel data-site="phoneDisplay" href="tel:+74951289041">+7 495 128-90-41</a></p></div>
+        <div class="contact-card"><h3>Telegram</h3><p><a data-site-href="telegramUrl" data-site="telegramHandle" href="https://t.me/forma_studio" target="_blank" rel="noopener">@forma_studio</a></p></div>
+        <div class="contact-card"><h3>WhatsApp</h3><p><a data-site-href="whatsappUrl" href="https://wa.me/74951289041" target="_blank" rel="noopener">Написать в WhatsApp</a></p></div>
+        <div class="contact-card"><h3>Адрес</h3><p data-site="addressFull">Москва, Большая Никитская ул., 22с1</p></div>
+      </div>
+      <div class="map-placeholder" role="img" aria-label="Карта"><div><span data-site="brand">FORMA</span><p data-site="addressFull">Большая Никитская ул., 22с1</p></div></div>
+      <div class="section-head" style="margin-top:32px"><p class="eyebrow">Заявка</p><h2>Оставьте контакты</h2><p class="section-lede">Перезвоним, уточним задачу и назовём ориентир по цене.</p></div>
+      <form class="book-form" id="contact-form" novalidate>
+        <div class="field"><label for="name">Ваше имя</label><input id="name" name="name" type="text" placeholder="Имя" /></div>
+        <div class="field"><label for="phone">Телефон</label><input id="phone" name="phone" type="tel" placeholder="+7 (999) 000-00-00" maxlength="18" /></div>
+        <div class="field"><label for="car">Марка и модель</label><input id="car" name="car" type="text" placeholder="Например, BMW X5 2021" /></div>
+        <div class="field"><label for="service">Что нужно</label>
+          <select id="service" name="service">
+            <option value="">Выберите услугу</option>
+            <option>Оклейка плёнкой</option>
+            <option>Полировка</option>
+            <option>Керамика и защитные покрытия</option>
+            <option>Химчистка салона</option>
+            <option>Комплекс</option>
+            <option>Другое</option>
+          </select>
+        </div>
+        <label class="check"><input type="checkbox" name="consent" checked /><span>Даю согласие на обработку персональных данных для ответа на моё обращение.</span></label>
+        <button class="btn btn-primary btn-block" type="button">
+          <span class="btn-label">Получить консультацию</span>
+          <span class="btn-spinner" aria-hidden="true"></span>
+        </button>
+      </form>
+      <div class="messenger-row">
+        <p class="messenger-label">Или напишите в мессенджер</p>
+        <div class="messenger-grid">
+          <a class="messenger-card js-demo-link" href="#" data-site-href="telegramUrl"><span class="messenger-ico" aria-hidden="true">✈</span><span class="messenger-text"><strong>Telegram</strong><span data-site="telegramHandle">@forma_studio</span></span></a>
+          <a class="messenger-card js-demo-link" href="#" data-site-href="whatsappUrl"><span class="messenger-ico" aria-hidden="true">☎</span><span class="messenger-text"><strong>WhatsApp</strong><span data-site="phoneDisplay">+7 495 128-90-41</span></span></a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <div id="chrome-bottom"></div>
+  <script src="js/site-config.js?v=1"></script>
+  <script src="js/chrome.js?v=35"></script>
+  <script src="js/app.js?v=30" defer></script>
+</body>
+</html>

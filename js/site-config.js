@@ -1,0 +1,27 @@
+/* Auto-generated from site.config.json — run: node tools/sync-config.mjs */
+window.SITE = {
+  "brand": "FORMA",
+  "brandSub": "Детейлинг",
+  "city": "Москва",
+  "tagline": "Детейлинг-студия в Москве.",
+  "heroTitle": "Детейлинг в Москве",
+  "metaDescription": "FORMA — детейлинг в Москве. Плёнка, керамика, полировка. Оставьте заявку — перезвоним.",
+  "phoneDisplay": "+7 495 128-90-41",
+  "phoneTel": "+74951289041",
+  "addressShort": "Большая Никитская, 22с1",
+  "addressFull": "Москва, Большая Никитская ул., 22с1",
+  "district": "Пресненский район",
+  "metro": "м. Арбатская",
+  "hours": "Пн–Сб 10:00–21:00",
+  "hoursExtra": "Вс — выходной",
+  "hoursBooking": "по записи",
+  "telegramUrl": "https://t.me/forma_studio",
+  "telegramHandle": "@forma_studio",
+  "whatsappUrl": "https://wa.me/74951289041",
+  "mapsUrl": "https://yandex.ru/maps/?text=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%B0%D1%8F%20%D0%9D%D0%B8%D0%BA%D0%B8%D1%82%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB.%2C%2022%D1%811",
+  "year": 2026,
+  "demoNote": "Только демо-версия",
+  "footerNote": "демо-прототип",
+  "ctaLabel": "Связаться",
+  "ctaDockLabel": "Связаться с нами"
+};
