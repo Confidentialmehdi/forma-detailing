@@ -27,3 +27,26 @@ This folder is ready for Netlify Drop or any static host:
 
 - Drag the project folder onto [app.netlify.com/drop](https://app.netlify.com/drop), or
 - Connect the Git repo in Netlify and publish the root directory.
+
+## Lead finder (Moscow detailing)
+
+Local tool. Uses Yandex **API Поиска по организациям** (`search-maps.yandex.ru`). Keeps only prospects that already match: no website, Yandex `clients.site` / `.site` / `.app`, or (optional) a dead/thin custom site. Does not write rejected studios.
+
+1. Copy [`.env.example`](.env.example) → `.env` and set `YANDEX_GEOSEARCH_API_KEY`.
+2. Run:
+
+```bash
+# cheap keep rules only (default)
+node tools/find-leads.mjs --limit 20 --max-requests 40
+
+# also flag dead/suspended custom domains
+node tools/find-leads.mjs --limit 20 --max-requests 40 --check-sites
+```
+
+3. Open `leads/report.html` (also `leads/moscow.json` / `leads/moscow.csv`). The `leads/` folder is gitignored.
+
+Filter-only smoke (no API):
+
+```bash
+node tools/find-leads-smoke.mjs --fixture leads/smoke-input.json --check-sites
+```
