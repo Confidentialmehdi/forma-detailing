@@ -1,5 +1,6 @@
 /* Auto-generated from site.config.json — run: node tools/sync-config.mjs */
 window.SITE = {
+  "theme": "classic",
   "brand": "FORMA",
   "brandSub": "Детейлинг",
   "city": "Москва",
