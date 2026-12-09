@@ -1,12 +1,11 @@
 /* Auto-generated from site.config.json — run: node tools/sync-config.mjs */
 window.SITE = {
-  "theme": "classic",
   "brand": "FORMA",
   "brandSub": "Детейлинг",
   "city": "Москва",
-  "tagline": "Детейлинг-студия в Москве.",
-  "heroTitle": "Детейлинг в Москве",
-  "metaDescription": "FORMA — детейлинг в Москве. Плёнка, керамика, полировка. Оставьте заявку — перезвоним.",
+  "tagline": "Детейлинг-студия в центре Москвы.",
+  "heroTitle": "Защита и блеск под ваш авто",
+  "metaDescription": "FORMA — детейлинг в Москве. Плёнка, керамика, полировка. Оставьте заявку — перезвоним и назовём цену.",
   "phoneDisplay": "+7 495 128-90-41",
   "phoneTel": "+74951289041",
   "addressShort": "Большая Никитская, 22с1",
@@ -23,9 +22,6 @@ window.SITE = {
   "year": 2026,
   "demoNote": "Только демо-версия",
   "footerNote": "демо-прототип",
-  "ctaLabel": "Связаться",
-  "ctaDockLabel": "Связаться с нами",
-  "sportPackageBasic": "от 8 000",
-  "sportPackagePremium": "от 18 000",
-  "sportPackageDeluxe": "от 45 000"
+  "ctaLabel": "Узнать цену",
+  "ctaDockLabel": "Узнать цену"
 };

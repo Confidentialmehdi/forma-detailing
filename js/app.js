@@ -51,17 +51,34 @@
     if (form && !form.dataset.keepValues) form.reset();
   }
 
+  let modalCloseTimer = 0;
+
   function setModal(open) {
     const modal = document.getElementById("contact-modal");
     if (!modal) return;
-    modal.hidden = !open;
-    document.body.classList.toggle("modal-open", open);
+    window.clearTimeout(modalCloseTimer);
+
     if (open) {
       setMenu(false);
       resetModalView();
+      modal.hidden = false;
+      document.body.classList.add("modal-open");
+      // Next frame so the enter transition actually runs
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => modal.classList.add("is-open"));
+      });
       const input = modal.querySelector("#modal-name, input");
-      window.setTimeout(() => input?.focus(), 40);
+      window.setTimeout(() => input?.focus(), 180);
+      return;
     }
+
+    modal.classList.remove("is-open");
+    document.body.classList.remove("modal-open");
+    const finishClose = () => {
+      if (modal.classList.contains("is-open")) return;
+      modal.hidden = true;
+    };
+    modalCloseTimer = window.setTimeout(finishClose, 260);
   }
 
   function formatRuPhone(value) {
@@ -162,7 +179,7 @@
   document.addEventListener("keydown", (e) => {
     if (e.key !== "Escape") return;
     const modal = document.getElementById("contact-modal");
-    if (modal && !modal.hidden) setModal(false);
+    if (modal && (modal.classList.contains("is-open") || !modal.hidden)) setModal(false);
     else setMenu(false);
   });
 
@@ -261,6 +278,8 @@
     e.preventDefault();
     showDemoToast();
   });
+
+
 
   const reveals = [...document.querySelectorAll(
     ".section-head, .path-cards, .complex, .project-card, .steps li, .stat-row, .review-card, .book-form, .messenger-row, .page-card, .cta-band, .detail-layout, .dir-card, .home-dir, .path-card, .complex-link"

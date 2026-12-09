@@ -13,16 +13,6 @@ node tools/sync-config.mjs
 
 3. Refresh the site (or redeploy). Header, footer, contacts, and `data-site` fields pick up the new values.
 
-## Themes
-
-Two visual designs share the same structure:
-
-- **classic** (default) — dark + bronze — `css/styles.css`
-- **sport** — dark + yellow — `css/styles-sport.css`
-
-Keep `"theme": "classic"` in `site.config.json` for the main design.  
-Open the sport variant without changing the default: [`sport.html`](sport.html) or `index.html?theme=sport`.
-
 ## Local preview
 
 ```bash

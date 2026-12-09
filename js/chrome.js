@@ -15,8 +15,8 @@
   const demoNote = SITE.demoNote || "Только демо-версия";
   const year = SITE.year || new Date().getFullYear();
   const footerNote = SITE.footerNote || "демо-прототип";
-  const ctaLabel = SITE.ctaLabel || "Связаться";
-  const ctaDockLabel = SITE.ctaDockLabel || "Связаться с нами";
+  const ctaLabel = SITE.ctaLabel || "Узнать цену";
+  const ctaDockLabel = SITE.ctaDockLabel || "Узнать цену";
   const addressHours = [addressShort, hours].filter(Boolean).join(" · ");
 
   const header = `
@@ -67,13 +67,13 @@
     <div class="contact-modal-panel" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
       <button class="contact-modal-close js-close-contact" type="button" aria-label="Закрыть">×</button>
       <div class="modal-view" data-view="form">
-        <p class="eyebrow">Консультация</p>
-        <h2 id="contact-modal-title">Получить консультацию</h2>
-        <p class="section-lede">Оставьте контакты — перезвоним и подскажем по услуге и цене.</p>
+        <p class="eyebrow">Расчёт</p>
+        <h2 id="contact-modal-title">Узнать цену под ваше авто</h2>
+        <p class="section-lede">Имя и телефон — перезвоним в рабочее время и назовём ориентир. Без обязательств.</p>
         <form class="book-form modal-form" id="modal-contact-form" novalidate>
           <div class="field">
             <label for="modal-name">Ваше имя</label>
-            <input id="modal-name" name="name" type="text" placeholder="Имя" autocomplete="name" />
+            <input id="modal-name" name="name" type="text" placeholder="Как к вам обращаться" autocomplete="name" />
           </div>
           <div class="field">
             <label for="modal-phone">Телефон</label>
@@ -100,10 +100,10 @@
           </div>
           <label class="check">
             <input type="checkbox" name="consent" checked />
-            <span>Даю согласие на обработку персональных данных для ответа на моё обращение.</span>
+            <span>Согласие на обработку данных для ответа на заявку</span>
           </label>
           <button class="btn btn-primary btn-block js-modal-submit" type="button">
-            <span class="btn-label">Получить консультацию</span>
+            <span class="btn-label">Узнать цену</span>
             <span class="btn-spinner" aria-hidden="true"></span>
           </button>
         </form>
@@ -111,7 +111,7 @@
       <div class="modal-view modal-success" data-view="success" hidden>
         <p class="eyebrow">Готово</p>
         <h2 id="contact-modal-success-title">Заявка принята</h2>
-        <p class="section-lede">Мы получили ваш запрос и перезвоним в рабочее время.</p>
+        <p class="section-lede">Перезвоним в рабочее время и назовём ориентир по цене.</p>
         <button class="btn btn-primary btn-block js-close-contact" type="button">Закрыть</button>
       </div>
     </div>
