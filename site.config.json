@@ -23,5 +23,8 @@
   "demoNote": "Только демо-версия",
   "footerNote": "демо-прототип",
   "ctaLabel": "Связаться",
-  "ctaDockLabel": "Связаться с нами"
+  "ctaDockLabel": "Связаться с нами",
+  "sportPackageBasic": "от 8 000",
+  "sportPackagePremium": "от 18 000",
+  "sportPackageDeluxe": "от 45 000"
 }
