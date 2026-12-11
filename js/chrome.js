@@ -15,8 +15,8 @@
   const demoNote = SITE.demoNote || "Только демо-версия";
   const year = SITE.year || new Date().getFullYear();
   const footerNote = SITE.footerNote || "демо-прототип";
-  const ctaLabel = SITE.ctaLabel || "Узнать цену";
-  const ctaDockLabel = SITE.ctaDockLabel || "Узнать цену";
+  const ctaLabel = SITE.ctaLabel || "Связаться";
+  const ctaDockLabel = SITE.ctaDockLabel || "Связаться с нами";
   const addressHours = [addressShort, hours].filter(Boolean).join(" · ");
 
   const header = `
@@ -68,7 +68,7 @@
       <button class="contact-modal-close js-close-contact" type="button" aria-label="Закрыть">×</button>
       <div class="modal-view" data-view="form">
         <p class="eyebrow">Расчёт</p>
-        <h2 id="contact-modal-title">Узнать цену под ваше авто</h2>
+        <h2 id="contact-modal-title">Получить консультацию</h2>
         <p class="section-lede">Имя и телефон — перезвоним в рабочее время и назовём ориентир. Без обязательств.</p>
         <form class="book-form modal-form" id="modal-contact-form" novalidate>
           <div class="field">
@@ -103,7 +103,7 @@
             <span>Согласие на обработку данных для ответа на заявку</span>
           </label>
           <button class="btn btn-primary btn-block js-modal-submit" type="button">
-            <span class="btn-label">Узнать цену</span>
+            <span class="btn-label">Получить консультацию</span>
             <span class="btn-spinner" aria-hidden="true"></span>
           </button>
         </form>

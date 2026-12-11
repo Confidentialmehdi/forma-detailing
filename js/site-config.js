@@ -22,6 +22,6 @@ window.SITE = {
   "year": 2026,
   "demoNote": "Только демо-версия",
   "footerNote": "демо-прототип",
-  "ctaLabel": "Узнать цену",
-  "ctaDockLabel": "Узнать цену"
+  "ctaLabel": "Связаться",
+  "ctaDockLabel": "Связаться с нами"
 };
